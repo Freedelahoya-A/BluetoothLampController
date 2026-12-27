@@ -179,12 +179,14 @@ static int att_write_callback(hci_con_handle_t connection_handle, uint16_t att_h
             start_shifts(1);
         } else if (cmd == 2) {
             start_shifts(2);
-        } else if (cmd == 3) {
+        } else if (cmd == 5) {
             start_party_mode();
         } else if (cmd == 4) {
             start_fib_random_mode();
         } else if (cmd == 0) {
             stop_all();
+        } else if (cmd == 3) {
+            start_shifts(3);
         }
     }
     return 0;
